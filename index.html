@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>رسالة خاصة 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    direction: rtl;
+}
+
+.box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 25px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    animation: fade 1s ease;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    margin: 15px 0;
+    font-size: 16px;
+    text-align: center;
+}
+
+button {
+    background: #ff6f91;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff4d73;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+.message {
+    display: none;
+    animation: fade 1.2s ease;
+}
+
+@keyframes fade {
+    from {opacity: 0; transform: scale(0.9);}
+    to {opacity: 1; transform: scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="box" id="loginBox">
+    <h2>🔒 دخول سري</h2>
+    <p>اكتب الباسورد عشان تشوف الرسالة</p>
+    <input type="password" id="password" placeholder="الباسورد هنا">
+    <button onclick="check()">دخول</button>
+    <div class="error" id="error"></div>
+</div>
+
+<div class="box message" id="messageBox">
+    <h2>💌 رسالة ليك</h2>
+    <p>
+        أنا عملت الصفحة دي مخصوص عشانك ❤️  
+        يمكن الدنيا تبقى ملخبطة شوية  
+        بس وجودك في حياتي حاجة كبيرة  
+        ومهما يحصل… إنت غالي عندي 🤍
+    </p>
+</div>
+
+<script>
+function check() {
+    var pass = document.getElementById("password").value;
+    if (pass === "692004") {
+        document.getElementById("loginBox").style.display = "none";
+        document.getElementById("messageBox").style.display = "block";
+    } else {
+        document.getElementById("error").innerText = "الباسورد غلط 😅";
+    }
+}
+</script>
+
+</body>
+</html>
+.html
